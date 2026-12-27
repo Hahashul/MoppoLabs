@@ -6,7 +6,7 @@ Run your team of AI agents on your Windows computer.
 
 ## Install
 
-1. Open **Releases** on the right and download `MoppoLabs-Setup-0.96.5-x64.exe`.
+1. Open **Releases** on the right and download `MoppoLabs-Setup-0.96.6-x64.exe`.
 2. Run it. If Windows says "unknown publisher", click **More info**, then **Run anyway**.
 3. Import the team pack file your administrator sends you.
 4. Sign in with your own AI account.
